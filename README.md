@@ -17,16 +17,18 @@ Fokus pembelajaran saya saat ini meliputi pengembangan web menggunakan Laravel, 
 - Laravel
 - MySQL
 
+Currently Learning
+-Web Development
+-Laravel Framework
+-Software Development
+
+Goals
+-Mengembangkan kemampuan pemrograman.
+-Membangun aplikasi yang bermanfaat.
+-Mempelajari teknologi baru di bidang software development.
 ---
 
-Currently Learning
-Web Development
-Laravel Framework
-Software Development
-Goals
-Mengembangkan kemampuan pemrograman.
-Membangun aplikasi yang bermanfaat.
-Mempelajari teknologi baru di bidang software development.
+
 <p align="center">
   Thanks for visiting my profile!
 </p>
