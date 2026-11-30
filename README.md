@@ -7,7 +7,7 @@
 
 👋 About Me
 
-Halo! Saya KhOirul Dunyarr, siswa kelas XI jurusan PPLG di SMKN 1 Padaherang.
+Halo! Saya Khoirul Dunyarr, siswa kelas XI jurusan PPLG di SMKN 1 Padaherang.
 
 💻 Technologies
 
