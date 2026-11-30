@@ -29,6 +29,10 @@ Goals
 - Membangun aplikasi yang bermanfaat.
 - Mempelajari teknologi baru di bidang software development.
 
+Projects
+
+Coming Soon — More projects to be added.
+
 ---
 
 
