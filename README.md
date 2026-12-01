@@ -31,7 +31,18 @@ Goals
 
 Projects
 
-Coming Soon — More projects to be added.
+Vehicle Information Website
+
+A group project built with HTML, CSS, PHP,Laravel, and Bootstrap, focused on displaying information about various vehicles.
+
+Completed and presented as a group project..
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
 ---
 
